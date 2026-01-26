@@ -1,0 +1,12 @@
+[project]
+name = "isaac-wbc"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "agile",
+]
+
+[tool.uv.sources]
+agile = { git = "https://github.com/nvidia-isaac/WBC-AGILE" }
